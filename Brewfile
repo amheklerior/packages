@@ -80,6 +80,7 @@ brew "tree-sitter-cli"  # parser generator (used for Neovim syntax highlighting)
 # ------------------------------------------------------------------------------
 # APPLICATIONS
 # ------------------------------------------------------------------------------
+# NOTE: work apps live in each job's own Brewfile (see ~/.config/work/<job>)
 
 # my workflow core apps
 cask "1password"        # password manager, SSH keys store and SSH agent
@@ -98,16 +99,6 @@ cask "google-chrome"    # standard browser for web dev
 cask "discord"          # communties' comms platform
 cask "telegram"         # messaging app
 cask "steam"            # PC gaming platform
-
-# work-specific apps
-cask "notion"                   # wiki, notes, and docs
-cask "linear"                   # project management tool
-cask "slack"                    # team messaging app
-cask "microsoft-teams"          # team meetings app
-cask "pritunl"                  # OpenVPN client
-cask "dbngin"                   # DB-servers manager (to start/stop DB servers locally)
-cask "sequel-ace"               # DB management tool
-cask "unifi-identity-endpoint"  # office door and wifi authentication app
 
 # Mac App Store apps
 mas "Pages", id: 361309726        # Apple's word processor app
