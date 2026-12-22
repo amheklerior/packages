@@ -4,7 +4,7 @@ My list of packages to be installed on MacOS via [Homebrew](https://brew.sh/), f
 
 > [!IMPORTANT]
 >
-> If you want to keep track of your package list, [fork](https://github.com/Amheklerior/packages/fork) the repo first.
+> If you want to keep track of your package list, [fork](https://github.com/amheklerior/packages/fork) the repo first.
 
 ## Getting Started
 
@@ -23,7 +23,7 @@ Then, download the file and make any desired changes:
 
 ```bash
 # download the Brewfile to ~/Brewfile
-curl -o $HOME/Brewfile https://raw.githubusercontent.com/Amheklerior/packages/HEAD/Brewfile
+curl -o $HOME/Brewfile https://raw.githubusercontent.com/amheklerior/packages/HEAD/Brewfile
 
 # edit the file
 vim $HOME/Brewfile
@@ -47,7 +47,7 @@ define, in a single place:
 - _Go_ tools (`go "xyz"`),
 - _VS Code_ extentions (`vscode "xyz"`).
 
-It is used as part of my [System Environment Setup](https://github.com/Amheklerior/sysenv) for quickly setting up new
+It is used as part of my [System Environment Setup](https://github.com/amheklerior/sysenv) for quickly setting up new
 machines.
 
 > [!TIP]
