@@ -23,6 +23,7 @@ brew "zsh"                      # the shell
 brew "starship"                 # cross-shell customizable prompt
 brew "zsh-autosuggestions"      # history-based command completion for zsh shell
 brew "zsh-syntax-highlighting"  # syntax highlighting for zsh shell
+brew "fzf-tab"                  # fzf-powered completion menu for zsh shell
 
 # core tools
 brew "zoxide"           # `cd` replacement
@@ -64,7 +65,6 @@ brew "docker-buildx"    # docker buildx CLI plugin (BuildKit builds)
 brew "docker-credential-helper" # store registry credentials in the macOS keychain
 brew "nginx"           # web server, used to validate nginx configs locally (`nginx -t`)
 
-go "github.com/catilac/plistwatch" # plist changes monitoring tool
 
 
 # ------------------------------------------------------------------------------
