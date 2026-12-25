@@ -18,8 +18,7 @@ cask "font-victor-mono-nerd-font"       # by Rubjo
 # terminal emulator
 cask "ghostty"          # a cross-platform terminal emulator by Mitchell Hashimoto
 
-# zsh shell and plugins
-brew "zsh"                      # the shell
+# zsh prompt and plugins (the shell itself is the macOS built-in /bin/zsh)
 brew "starship"                 # cross-shell customizable prompt
 brew "zsh-autosuggestions"      # history-based command completion for zsh shell
 brew "zsh-syntax-highlighting"  # syntax highlighting for zsh shell
